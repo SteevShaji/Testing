@@ -1,0 +1,26 @@
+{
+  "name": "royalvoyager-qa",
+  "version": "1.0.0",
+  "description": "QA/QE Automation Suite — RoyalVoyager Cruise Platform",
+  "private": true,
+  "scripts": {
+    "test":             "npx playwright test",
+    "test:smoke":       "npx playwright test --grep @smoke",
+    "test:auth":        "npx playwright test --grep @auth",
+    "test:security":    "npx playwright test --grep @security",
+    "test:p1":          "npx playwright test --grep @P1",
+    "test:headed":      "npx playwright test --headed",
+    "test:debug":       "npx playwright test --debug",
+    "test:ui":          "npx playwright test --ui",
+    "report":           "npx playwright show-report reports/html-report",
+    "install:browsers": "npx playwright install chromium",
+    "clean":            "rm -rf test-results/ .auth/"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node":      "^20.0.0",
+    "typescript":       "^5.0.0",
+    "dotenv":           "^16.0.0",
+    "tsx":              "^4.0.0"
+  }
+}
